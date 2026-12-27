@@ -1,7 +1,7 @@
 <a href="https://oflasfar.space/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="Omar Farouk Lasfar. Cloud. Infra. Engineer. Engineering student at UTT, France." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" alt="Omar Farouk Lasfar. Cloud. Infra. Engineer. Engineering student at UTT, France." width="100%">
   </picture>
 </a>
 
@@ -19,6 +19,8 @@ I work on the layer under the product: **cloud, identity, Linux and networks**. 
 - **Freelance:** Docker, CI/CD, Terraform and Linux deployments, [on Upwork](https://www.upwork.com/freelancers/~0103f329832e7cbac3)
 - **Preparing:** Microsoft Azure Fundamentals (AZ-900)
 
+<img src="assets/packet.svg" alt="Animation: a request leaves a laptop, crosses a switch, an access check and the cloud, reaches a Linux server, and the answer comes back." width="100%">
+
 ## Cloud & DevOps
 
 Three projects you can clone and run on your own machine. No cloud account needed.
@@ -28,6 +30,10 @@ Three projects you can clone and run on your own machine. No cloud account neede
 | **[compose-monitoring-stack](https://github.com/oflasfar/compose-monitoring-stack)**<br>[![CI](https://github.com/oflasfar/compose-monitoring-stack/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/oflasfar/compose-monitoring-stack/actions/workflows/ci.yml) | Metrics, a dashboard and tested alerts for a small web app | Prometheus, Grafana, Alertmanager, Docker Compose |
 | **[task-manager-cicd](https://github.com/oflasfar/task-manager-cicd)**<br>[![CI/CD](https://github.com/oflasfar/task-manager-cicd/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/oflasfar/task-manager-cicd/actions/workflows/ci-cd.yml) | A pipeline that lints, tests, scans and builds, with a deployment script that rolls back on failure | GitHub Actions, Docker, FastAPI, PostgreSQL, Trivy |
 | **[serverless-url-shortener](https://github.com/oflasfar/serverless-url-shortener)**<br>[![CI](https://github.com/oflasfar/serverless-url-shortener/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/oflasfar/serverless-url-shortener/actions/workflows/ci.yml) | AWS serverless services described in code and run on LocalStack | Terraform, Lambda, API Gateway, DynamoDB, SQS |
+
+<img src="assets/terminal.svg" alt="Terminal animation. make up: 12 of 12 services healthy. make test: all targets ok. make break: two alerts fire. make up: both alerts resolve." width="100%">
+
+<p align="center"><sub>Results from a real run of <a href="https://github.com/oflasfar/compose-monitoring-stack#how-i-tested-the-alerts">compose-monitoring-stack</a>, shortened.</sub></p>
 
 ## Products
 
