@@ -1,198 +1,91 @@
-# 👋 Hi, I'm Omar Farouk LASFAR
-
-<div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Omar%20Farouk%20LASFAR&fontSize=42&fontAlignY=35&desc=Cloud%20%7C%20Cybersecurity%20%7C%20Software%20Engineering&descSize=18&descAlignY=55&animation=twinkling)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Oflasfar@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-farouk-lasfar/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oflasfar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://oflasfar.space/)
-
-</div>
-
-## 👨‍💻 About Me
-
-I'm an engineering student at **Université de Technologie de Troyes (UTT)**, specializing in **Networks and Telecommunications**.
-
-My technical interests include cloud computing, cybersecurity, IT infrastructure, networking, and software development.
-
-I enjoy building software projects, exploring new technologies, and applying my technical knowledge to practical problems.
-
-- 🎓 **Education:** Engineering degree in Networks and Telecommunications — UTT
-- ☁️ **Interests:** Cloud Computing, IT Infrastructure and Cybersecurity
-- 🌐 **Networking:** TCP/IP, IPv4, DNS and Linux
-- 💻 **Development:** C, Java, C#, Python, JavaScript and TypeScript
-- 🗄️ **Databases:** SQL and database development
-- 🤝 **Community:** Volunteer involved in solidarity initiatives
-- 📍 **Location:** France
-
-## 🎯 Career Goals
-
-I'm interested in opportunities related to:
-
-- Cloud Computing and Cloud Infrastructure
-- Systems and Network Administration
-- Cybersecurity and Network Security
-- Software Development and Automation
-
-I'm particularly interested in a **six-month internship in Cloud Computing, IT Infrastructure or Cybersecurity**.
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### 🌐 Networking and Systems
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Networking-00599C?style=flat-square)
-![DNS](https://img.shields.io/badge/DNS-Networking-0078D4?style=flat-square)
-
-- Computer networks and IPv4
-- TCP/IP and DNS
-- Linux and system administration
-
-### ☁️ Cloud and Cybersecurity
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-4285F4?style=flat-square&logo=icloud&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-2E8B57?style=flat-square&logo=securityscorecard&logoColor=white)
-
-- Cloud computing fundamentals
-- Network and system security fundamentals
-- Cybersecurity awareness
-
-### 🧰 Frameworks, Databases and Tools
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-
-## 🚀 Featured Projects
-
-### 🚒 Fire Station Management Application
-**C# · .NET · Windows Forms · SQLite**
-
-An application designed to manage fire station personnel, teams, missions and interventions.
-
-[View Repository](https://github.com/oflasfar/Application-Windows-Forms-Caserne-des-Pompiers)
-
-### 🎮 Dragon Adventure Game
-**Java · Object-Oriented Programming**
-
-An adventure game featuring multiple characters and turn-based combat, developed using object-oriented programming principles.
-
-[View Repository](https://github.com/oflasfar/Jeu-Dragon-Java)
-
-### 🎲 Yams Game
-**Programming · Game Logic**
-
-A dice game implementing scoring rules and game mechanics.
-
-[View Repository](https://github.com/oflasfar/Jeux-de-yams-P11)
-
-### 🌐 Network Simulation in C
-**C · Computer Networks**
-
-A network simulation project involving frame transmission, Ethernet handling, MAC tables and switch forwarding logic.
-
-[View Repository](https://github.com/oflasfar/Projet-Reseau-C)
-
-### 📱 Android Application
-**Java · Android · API Integration**
-
-An Android application involving communication with an external API.
-
-### 🌐 Web Application
-**React · TypeScript · API**
-
-A web development project combining a React frontend with TypeScript and API integration.
-
-## 💼 Professional Experience
-
-### Database Development and Administration Intern
-**ZenConseil — Strasbourg, France**  
-April – July 2026
-
-- Participated in database management, maintenance and optimization.
-- Developed a web application to automate client report generation from dashboard data.
-- Contributed to software development and database-related activities in a professional environment.
-
-## 🎓 Education
-
-### Engineering Degree — Networks and Telecommunications
-**Université de Technologie de Troyes (UTT)**  
-2026 – Present
-
-Focus on networking, telecommunications, cloud computing, IT infrastructure and cybersecurity.
-
-### BUT Informatique — Application Development
-**IUT Robert Schuman, Université de Strasbourg**  
-2024 – 2026
-
-Coursework in software development, programming, databases, web technologies and project management.
-
-## 📜 Certifications and Training
-
-- IBM — Cloud Computing Fundamentals (2026)
-- AWS — Introduction to Cloud Computing (2025)
-- Google — Machine Learning (2025)
-- HP LIFE — Introduction to Cybersecurity Awareness
-- Udemy — Python Programming (31.5 hours, 2025)
-
-## 🌍 Languages
-
-- 🇲🇦 Arabic — Native
-- 🇫🇷 French — C1
-- 🇬🇧 English — B2
-- 🇪🇸 Spanish — A2
-
-## 🤝 Volunteering and Leadership
-
-I participate in solidarity initiatives supporting people experiencing hardship and students.
-
-My volunteering includes organizing distributions of meals, clothing and essential supplies, as well as coordinating local, national and international solidarity activities.
-
-I also have experience coaching young football players, organizing training sessions and supporting their individual progress.
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=oflaslar&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oflasfar&theme=tokyonight&hide_border=true&layout=compact)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=oflasfar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-</div>
-
-## 📫 Let's Connect
-
-I'm always interested in discussing cloud computing, networking, cybersecurity, software development and collaborative projects.
-
-- 📧 Email: [Oflasfar@gmail.com](mailto:Oflasfar@gmail.com)
-- 💼 LinkedIn: [omar-farouk-lasfar](https://www.linkedin.com/in/omar-farouk-lasfar/)
-- 💻 GitHub: [oflasfar](https://github.com/oflasfar)
-- 🌐 Website: [oflasfar.space](https://oflasfar.space/)
-
----
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
-
-</div>
+<a href="https://oflasfar.space/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="Omar Farouk Lasfar. Cloud. Infra. Engineer. Engineering student at UTT, France." width="100%">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://oflasfar.space/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/omar-farouk-lasfar/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.upwork.com/freelancers/~0103f329832e7cbac3"><b>Upwork</b></a> &nbsp;·&nbsp;
+  <a href="https://oflasfar.space/cv.pdf"><b>CV (French)</b></a> &nbsp;·&nbsp;
+  <a href="https://oflasfar.space/contact/"><b>Contact</b></a>
+</p>
+
+I work on the layer under the product: **cloud, identity, Linux and networks**. I study Networks & Telecommunications at Université de Technologie de Troyes (UTT), and I learn by building.
+
+- **Looking for:** a 6-month cloud & infrastructure internship, from July 2027
+- **Freelance:** Docker, CI/CD, Terraform and Linux deployments, [on Upwork](https://www.upwork.com/freelancers/~0103f329832e7cbac3)
+- **Preparing:** Microsoft Azure Fundamentals (AZ-900)
+
+## Cloud & DevOps
+
+Three projects you can clone and run on your own machine. No cloud account needed.
+
+| Project | What it shows | Built with |
+|---|---|---|
+| **[compose-monitoring-stack](https://github.com/oflasfar/compose-monitoring-stack)**<br>[![CI](https://github.com/oflasfar/compose-monitoring-stack/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/oflasfar/compose-monitoring-stack/actions/workflows/ci.yml) | Metrics, a dashboard and tested alerts for a small web app | Prometheus, Grafana, Alertmanager, Docker Compose |
+| **[task-manager-cicd](https://github.com/oflasfar/task-manager-cicd)**<br>[![CI/CD](https://github.com/oflasfar/task-manager-cicd/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/oflasfar/task-manager-cicd/actions/workflows/ci-cd.yml) | A pipeline that lints, tests, scans and builds, with a deployment script that rolls back on failure | GitHub Actions, Docker, FastAPI, PostgreSQL, Trivy |
+| **[serverless-url-shortener](https://github.com/oflasfar/serverless-url-shortener)**<br>[![CI](https://github.com/oflasfar/serverless-url-shortener/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/oflasfar/serverless-url-shortener/actions/workflows/ci.yml) | AWS serverless services described in code and run on LocalStack | Terraform, Lambda, API Gateway, DynamoDB, SQS |
+
+## Products
+
+**[Murmell](https://murmell.com/)** · in active development<br>
+A cloud workspace on Azure where several coding agents share one repository without overwriting each other. Each project gets its own isolated environment.
+
+**Hanta Tracker** · launched in May 2026<br>
+Official outbreak bulletins from WHO, ECDC, CDC and other agencies on one map, with every source cited. I co-built it and handled security, infrastructure and compliance. Covered by [Pokaa](https://pokaa.fr/2026/05/18/hantavirus-a-19-ans-un-strasbourgeois-lance-un-site-pour-suivre-l-evolution-du-virus/), [L'Est Éclair](https://www.lest-eclair.fr/id805601/article/2026-05-13/un-site-dun-etudiant-aubois-repertorie-les-cas-dhantavirus) and [Canal 32](https://www.canal32.fr/thematiques/economie/sujet/15-millions-de-vues-hanta-trackerapp-lapplication-signee-par-un-etudiant-de-lutt-du-04-juin-2026.html).
+
+## Experience
+
+**Software & Database Intern, ZenConseil** · Strasbourg, April to July 2026<br>
+Led a web app that generates client reports, from the first user meeting to production with Docker and GitLab CI/CD.
+
+## Skills
+
+| Area | What I use |
+|---|---|
+| **Cloud & DevOps** | Azure, AWS, Docker, Terraform, GitHub Actions, GitLab CI/CD |
+| **Identity & security** | Entra ID, Intune, Purview, network security |
+| **Systems & networks** | Linux, TCP/IP, Ethernet, DNS, threads |
+| **Languages** | C, Java, C#/.NET, SQL · also Python, TypeScript, JavaScript, PHP |
+| **Data** | PostgreSQL, Power BI, Apache Superset |
+
+<details>
+<summary><b>University projects</b></summary>
+<br>
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Network simulation](https://github.com/oflasfar/Projet-Reseau-C) | Ethernet frames, MAC tables and switch logic, from scratch | C |
+| [2048 multiplayer](https://github.com/oflasfar/2048-Bits) | Multiplayer game with threads and mutexes | C, POSIX threads |
+| [Fire station management](https://github.com/oflasfar/Application-Windows-Forms-Caserne-des-Pompiers) | Crews, missions and interventions | C#, .NET, SQL |
+| [Yams](https://github.com/oflasfar/Jeux-de-yams-P11) | Browser game scored by a REST API | C#, JavaScript |
+| [Battleship](https://github.com/oflasfar/Bataille-Navale) | Desktop game with a strict MVC split | Java, Swing |
+| [Mobilization](https://github.com/oflasfar/Mobilization) | Serious game about a year of student life | TypeScript, React |
+| [AuditMaster](https://github.com/oflasfar/AuditMaster) | Serious game about auditing a university | Godot 4 |
+| [Dragon Quest](https://github.com/oflasfar/Jeu-Dragon-Java) | Turn-based combat built around design patterns | Java |
+| [Library app](https://github.com/oflasfar/Android-App-BU) | Android client for a REST API | Java, Android |
+
+</details>
+
+<details>
+<summary><b>Education, certifications and languages</b></summary>
+<br>
+
+**Education**
+- Engineering degree, Networks & Telecommunications, UTT · 2026 to 2029 (expected)
+- BUT Informatique, IUT Robert Schuman, Université de Strasbourg · 2024 to 2026
+
+**Certifications**
+- Cloud Computing Fundamentals, IBM · 2026
+- Introduction to Cloud Computing, AWS · 2025
+- Python Programming, Udemy · 2025
+- Cybersecurity Awareness, HP LIFE
+
+**Languages:** Arabic (native), French (C1), English (B2), Spanish (A2)
+
+**Volunteering:** board member and distribution lead at a charity in Strasbourg since 2023. We bring meals, clothes and equipment to people in need and students.
+
+</details>
